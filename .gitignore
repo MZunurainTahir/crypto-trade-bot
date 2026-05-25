@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+config.py
+trade_log.txt
+equity_curve.png
+*.csv
